@@ -1,0 +1,921 @@
+{
+  "week_id": "2026-W48",
+  "edition_no": 48,
+  "sunday": "2026-11-29",
+  "range_start": "2026-11-23",
+  "range_end": "2026-11-29",
+  "range_label": "23 – 29 November 2026",
+  "generated_at": "2026-11-29T15:59:26+00:00",
+  "standfirst": "Ella Langley leads the US Billboard Hot 100 with Choosin' Texas.",
+  "top_list_title": "Eight largest countries in the world by geographic area according to Encyclopaedia Britannica",
+  "banker": "Ella Langley — number one on the US Billboard Hot 100.",
+  "placeholder": false,
+  "portraits": {
+    "Katherine Heigl": {
+      "url": "media/36c4e16d0874a097.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Katherine_Heigl_at_27_Dresses_Premiere_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Katherine_Heigl_at_27_Dresses_Premiere_13.jpg",
+      "credit": "Photo from www.lukeford.net",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "title": "Katherine Heigl"
+    },
+    "Christina Applegate": {
+      "url": "media/a114c56ad1915929.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Christina_Applegate_2014_Comic_Con_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Christina_Applegate_2014_Comic_Con_(cropped).jpg",
+      "credit": "Gage Skidmore",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "title": "Christina Applegate"
+    },
+    "Tina Turner": {
+      "url": "media/e0fb4fc931a191c2.png",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Tina_Turner_Breaks_All_the_Rules.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Tina_Turner_Breaks_All_the_Rules.png",
+      "credit": "HBO",
+      "license": "Public domain",
+      "license_url": "",
+      "title": "Tina Turner"
+    },
+    "Rita Ora": {
+      "url": "media/1d9b03d636191595.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Oliver_Mark_-_Rita_Ora%2C_Berlin_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Oliver_Mark_-_Rita_Ora,_Berlin_2018.jpg",
+      "credit": "Oliver Mark",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "title": "Rita Ora"
+    },
+    "Bruce Lee": {
+      "url": "media/002e9eebe5c460cf.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Bruce_Lee_as_Chen_Zhen_%284x5_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Bruce_Lee_as_Chen_Zhen_(4x5_cropped).jpg",
+      "credit": "National General Pictures (original photo); uploaded by User:999real , cropped by User:Wabbuh",
+      "license": "Public domain",
+      "license_url": "",
+      "title": "Bruce Lee"
+    },
+    "Alan Ritchson": {
+      "url": "media/28084f55b9515d19.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Alan_Ritchson_at_TIFF_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Alan_Ritchson_at_TIFF_2025_(cropped).jpg",
+      "credit": "Danielle G. Campbell",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "title": "Alan Ritchson"
+    },
+    "Mary Elizabeth Winstead": {
+      "url": "media/7c8aba7bc4f9dfbc.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Mary_Elizabeth_Winstead_by_Gage_Skidmore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Mary_Elizabeth_Winstead_by_Gage_Skidmore.jpg",
+      "credit": "Gage Skidmore",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "title": "Mary Elizabeth Winstead"
+    },
+    "Gemma Chan": {
+      "url": "media/9735c05daab13ee1.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Gemma_Chan_at_the_2026_Berlin_International_Film_Festival-69949_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Gemma_Chan_at_the_2026_Berlin_International_Film_Festival-69949_(cropped).jpg",
+      "credit": "Harald Krichel",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "title": "Gemma Chan"
+    },
+    "Stefon Diggs": {
+      "url": "media/c8479b647c6fb795.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Stefon_Diggs_SEP2021_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Stefon_Diggs_SEP2021_(cropped).jpg",
+      "credit": "All-Pro Reels",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "title": "Stefon Diggs"
+    },
+    "Winston Churchill": {
+      "url": "media/0c0a5468050cab73.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Sir_Winston_Churchill_-_19086236948_%28restored%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Sir_Winston_Churchill_-_19086236948_(restored).jpg",
+      "credit": "",
+      "license": "Public domain",
+      "license_url": "",
+      "title": "Winston Churchill"
+    },
+    "Ben Stiller": {
+      "url": "media/bc612d4c9e3814ee.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/BenStiller-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:BenStiller-byPhilipRomano.jpg",
+      "credit": "PhilipRomano",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "title": "Ben Stiller"
+    },
+    "Zoë Kravitz": {
+      "url": "media/b489e2273d1d96bc.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Zoe_Kravitz_at_Caught_stealing_premiere_London_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Zoe_Kravitz_at_Caught_stealing_premiere_London_2025.jpg",
+      "credit": "Amy Martin Photography",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "title": "Zoë Kravitz"
+    },
+    "Aaron Rodgers": {
+      "url": "media/26b47d9bc79c603e.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Aaron_Rodgers_OCT2022_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Aaron_Rodgers_OCT2022_(cropped).jpg",
+      "credit": "All-Pro Reels",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "title": "Aaron Rodgers"
+    },
+    "Amanda Seyfried": {
+      "url": "media/b97eab8632750329.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Amanda_Seyfried_at_the_83rd_Venice_International_Film_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Amanda_Seyfried_at_the_83rd_Venice_International_Film_Festival.jpg",
+      "credit": "LucaFazPhoto",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "title": "Amanda Seyfried"
+    },
+    "Marisa Tomei": {
+      "url": "media/f9c93f072da10cad.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Marisa_Tomei_Photo_Op_GalaxyCon_Raleigh_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Marisa_Tomei_Photo_Op_GalaxyCon_Raleigh_2024_(cropped).jpg",
+      "credit": "Super Festivals from Ft. Lauderdale, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "title": "Marisa Tomei"
+    },
+    "Jay-Z": {
+      "url": "media/4ff732947be2b7a4.webp",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Jay-Z_meets_with_New_York_Senate_Majority_Leader_in_Albany_%28cropped%29.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Jay-Z_meets_with_New_York_Senate_Majority_Leader_in_Albany_(cropped).webp",
+      "credit": "Photo Courtesy of NYS Senate Media Services",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "title": "Jay-Z"
+    },
+    "Veruschka": {
+      "url": "media/dc876eff71c80104.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Veruschka_1968.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Veruschka_1968.jpg",
+      "credit": "Unknown author Unknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "title": "Veruschka"
+    },
+    "A. Samad Said": {
+      "url": "media/3ed751671c1a79b2.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/A._Samad_Said_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:A._Samad_Said_(cropped).jpg",
+      "credit": "Ahmad Ali Karim",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "title": "A. Samad Said"
+    },
+    "Pete Edochie": {
+      "url": "media/26e70ee22390ecbe.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Pete-edochie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Pete-edochie.jpg",
+      "credit": "Kelvin Jewel",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "title": "Pete Edochie"
+    },
+    "Strobe Talbott": {
+      "url": "media/acddf68fde899456.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/StrobeTalbott.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:StrobeTalbott.jpg",
+      "credit": "Unknown author Unknown author Original uploader was The Special Education Squad at en.wikipedia",
+      "license": "Public domain",
+      "license_url": "",
+      "title": "Strobe Talbott"
+    },
+    "Bronson Reed": {
+      "url": "media/552a0850dda7e09a.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Bronson_Reed_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Bronson_Reed_2022.jpg",
+      "credit": "House of Glory Wrestling",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "title": "Bronson Reed"
+    },
+    "Mike Love": {
+      "url": "media/6d95e8be35f02f2b.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Mike_Love_1962.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Mike_Love_1962.jpg",
+      "credit": "Capitol records",
+      "license": "Public domain",
+      "license_url": "",
+      "title": "Mike Love"
+    },
+    "Ella Langley": {
+      "url": "media/e2949c337e326f4f.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Ella_Langley_2026_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Ella_Langley_2026_(cropped).jpg",
+      "credit": "Rick Munroe",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "title": "Ella Langley"
+    },
+    "Take That": {
+      "url": "media/2ee7bdabf1014226.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Take_That_performing_in_Glasgow%2C_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Take_That_performing_in_Glasgow,_2017.jpg",
+      "credit": "Marc E.",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "title": "Take That"
+    },
+    "Jamie Miller": {
+      "url": "media/701aed3fa0a81a05.png",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Jamie_Miller_2022.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Jamie_Miller_2022.png",
+      "credit": "POPDUST",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "title": "Jamie Miller (singer)"
+    },
+    "ATEEZ": {
+      "url": "media/563037f2cf585078.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/ATEEZ_in_August_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:ATEEZ_in_August_2024_(cropped).jpg",
+      "credit": "pinkllamanade",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "title": "Ateez"
+    }
+  },
+  "people_window": "24 November 2026 – 4 December 2026",
+  "proper_nouns": [
+    "UK",
+    "US",
+    "Official Singles",
+    "Official Albums",
+    "Billboard Hot 100",
+    "Billboard 200",
+    "Take That",
+    "Dreamers",
+    "Ella Langley",
+    "Choosin' Texas",
+    "The Hunger Games: Sunrise on the Reaping",
+    "Panem",
+    "Jamie Miller",
+    "Babydoll",
+    "ATEEZ",
+    "GOLDEN HOUR : Part.6",
+    "Russia",
+    "Canada",
+    "China",
+    "United States",
+    "Brazil",
+    "Australia",
+    "India",
+    "Argentina",
+    "Canberra",
+    "Australian Alps",
+    "Molonglo River",
+    "Encyclopaedia Britannica",
+    "Take That",
+    "Ella Langley",
+    "Jamie Miller",
+    "ATEEZ"
+  ],
+  "births": [
+    {
+      "value": {
+        "year": 1978,
+        "who": "Katherine Heigl",
+        "what": "American actress and producer",
+        "on": "2026-11-24"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Katherine_Heigl",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    },
+    {
+      "value": {
+        "year": 1971,
+        "who": "Christina Applegate",
+        "what": "American actress",
+        "on": "2026-11-25"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Christina_Applegate",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    },
+    {
+      "value": {
+        "year": 1939,
+        "who": "Tina Turner",
+        "what": "American-Swiss singer-songwriter, dancer, and actress (died 2023)",
+        "on": "2026-11-26"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tina_Turner",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    },
+    {
+      "value": {
+        "year": 1990,
+        "who": "Rita Ora",
+        "what": "Kosovan-English singer-songwriter and actress",
+        "on": "2026-11-26"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rita_Ora",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    },
+    {
+      "value": {
+        "year": 1940,
+        "who": "Bruce Lee",
+        "what": "American-Chinese actor, martial artist, and screenwriter (died 1973)",
+        "on": "2026-11-27"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bruce_Lee",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    },
+    {
+      "value": {
+        "year": 1982,
+        "who": "Alan Ritchson",
+        "what": "American actor, model, singer, and songwriter",
+        "on": "2026-11-28"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alan_Ritchson",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    },
+    {
+      "value": {
+        "year": 1984,
+        "who": "Mary Elizabeth Winstead",
+        "what": "American actress and producer",
+        "on": "2026-11-28"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mary_Elizabeth_Winstead",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    },
+    {
+      "value": {
+        "year": 1982,
+        "who": "Gemma Chan",
+        "what": "English actress",
+        "on": "2026-11-29"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gemma_Chan",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    },
+    {
+      "value": {
+        "year": 1993,
+        "who": "Stefon Diggs",
+        "what": "American football player",
+        "on": "2026-11-29"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stefon_Diggs",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    },
+    {
+      "value": {
+        "year": 1874,
+        "who": "Winston Churchill",
+        "what": "English colonel, journalist, and politician, Prime Minister of the United Kingdom, Nobel Prize laureate (died 1965)",
+        "on": "2026-11-30"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Winston_Churchill",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    },
+    {
+      "value": {
+        "year": 1965,
+        "who": "Ben Stiller",
+        "what": "American actor, director, producer and screenwriter",
+        "on": "2026-11-30"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ben_Stiller",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    },
+    {
+      "value": {
+        "year": 1988,
+        "who": "Zoë Kravitz",
+        "what": "American actress, singer, and model",
+        "on": "2026-12-01"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Zo%C3%AB_Kravitz",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    },
+    {
+      "value": {
+        "year": 1983,
+        "who": "Aaron Rodgers",
+        "what": "American football player",
+        "on": "2026-12-02"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Aaron_Rodgers",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    },
+    {
+      "value": {
+        "year": 1985,
+        "who": "Amanda Seyfried",
+        "what": "American actress",
+        "on": "2026-12-03"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Amanda_Seyfried",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    },
+    {
+      "value": {
+        "year": 1964,
+        "who": "Marisa Tomei",
+        "what": "American actress",
+        "on": "2026-12-04"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Marisa_Tomei",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    },
+    {
+      "value": {
+        "year": 1969,
+        "who": "Jay-Z",
+        "what": "American rapper, producer, actor, and co-founder of Roc-A-Fella Records",
+        "on": "2026-12-04"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jay-Z",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    }
+  ],
+  "deaths": [
+    {
+      "value": {
+        "year": 2026,
+        "who": "Martha Firestone Ford",
+        "what": "101, American football executive and philanthropist, owner of the Detroit Lions (2014–2020).",
+        "on": "2026-11-24",
+        "proper_nouns": [
+          "Martha Firestone Ford",
+          "Detroit Lions"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_November_2026#24",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    },
+    {
+      "value": {
+        "year": 2026,
+        "who": "Veruschka",
+        "what": "87, German model and actress ( Casino Royale , Evil Thoughts , The Bride ).",
+        "on": "2026-11-24",
+        "proper_nouns": [
+          "Veruschka",
+          "Casino Royale",
+          "Evil Thoughts",
+          "The Bride"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_November_2026#24",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    },
+    {
+      "value": {
+        "year": 2026,
+        "who": "A. Samad Said",
+        "what": "91, Malaysian novelist and poet, lung infarction.",
+        "on": "2026-11-24",
+        "proper_nouns": [
+          "A. Samad Said"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_November_2026#24",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    },
+    {
+      "value": {
+        "year": 2026,
+        "who": "Pete Edochie",
+        "what": "79, Nigerian actor ( Billionaire's Club , Egg of Life , Unroyal ), prostate cancer.",
+        "on": "2026-11-25",
+        "proper_nouns": [
+          "Pete Edochie",
+          "Billionaire's Club",
+          "Egg of Life",
+          "Unroyal"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_November_2026#25",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    },
+    {
+      "value": {
+        "year": 2026,
+        "who": "Kitty Hart-Moxon",
+        "what": "99, Polish-British Holocaust survivor and writer.",
+        "on": "2026-11-25",
+        "proper_nouns": [
+          "Kitty Hart-Moxon"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_November_2026#25",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    },
+    {
+      "value": {
+        "year": 2026,
+        "who": "James Russell (inventor)",
+        "what": "95, American physicist, inventor of compact disc technology. (death announced on this date)",
+        "on": "2026-11-25",
+        "proper_nouns": [
+          "James Russell"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_November_2026#25",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    },
+    {
+      "value": {
+        "year": 2026,
+        "who": "Nigel Starmer-Smith",
+        "what": "81, English rugby union player ( Harlequins , Barbarians , national team ), rugby journalist and commentator, complications from dementia.",
+        "on": "2026-11-26",
+        "proper_nouns": [
+          "Nigel Starmer-Smith",
+          "Harlequins",
+          "Barbarians"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_November_2026#26",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    },
+    {
+      "value": {
+        "year": 2026,
+        "who": "Strobe Talbott",
+        "what": "80, American foreign policy analyst ( Time ) and diplomat, deputy secretary of state (1994–2001).",
+        "on": "2026-11-26",
+        "proper_nouns": [
+          "Strobe Talbott",
+          "Time"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_November_2026#26",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    },
+    {
+      "value": {
+        "year": 2026,
+        "who": "Bronson Reed",
+        "what": "38, Australian professional wrestler ( WWE , NJPW ), complications following surgery.",
+        "on": "2026-11-27",
+        "proper_nouns": [
+          "Bronson Reed",
+          "WWE",
+          "NJPW"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_November_2026#27",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    },
+    {
+      "value": {
+        "year": 2026,
+        "who": "Mike Love",
+        "what": "85, American Hall of Fame musician ( The Beach Boys ) and songwriter (\" Everyone's in Love with You \", \" Kokomo \").",
+        "on": "2026-11-28",
+        "proper_nouns": [
+          "Mike Love",
+          "Hall of Fame",
+          "The Beach Boys",
+          "Everyone's in Love with You",
+          "Kokomo"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_November_2026#28",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    }
+  ],
+  "charts": [
+    {
+      "value": {
+        "territory": "US",
+        "chart": "Billboard Hot 100",
+        "title": "Choosin' Texas",
+        "artist": "Ella Langley"
+      },
+      "source": {
+        "name": "Billboard Hot 100",
+        "url": "https://www.billboard.com/charts/hot-100/",
+        "license": ""
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    }
+  ],
+  "box_office": [],
+  "top_list": [
+    {
+      "value": {
+        "label": "Russia",
+        "value": "1st largest country by area"
+      },
+      "source": {
+        "name": "britannica.com",
+        "url": "https://www.britannica.com/topic/political-system/Federalism",
+        "license": ""
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    },
+    {
+      "value": {
+        "label": "Canada",
+        "value": "2nd largest country by area"
+      },
+      "source": {
+        "name": "britannica.com",
+        "url": "https://www.britannica.com/topic/political-system/Federalism",
+        "license": ""
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    },
+    {
+      "value": {
+        "label": "China",
+        "value": "3rd largest country by area"
+      },
+      "source": {
+        "name": "britannica.com",
+        "url": "https://www.britannica.com/topic/political-system/Federalism",
+        "license": ""
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    },
+    {
+      "value": {
+        "label": "United States",
+        "value": "4th largest country by area"
+      },
+      "source": {
+        "name": "britannica.com",
+        "url": "https://www.britannica.com/topic/political-system/Federalism",
+        "license": ""
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    },
+    {
+      "value": {
+        "label": "Brazil",
+        "value": "5th largest country by area"
+      },
+      "source": {
+        "name": "britannica.com",
+        "url": "https://www.britannica.com/topic/political-system/Federalism",
+        "license": ""
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    },
+    {
+      "value": {
+        "label": "Australia",
+        "value": "6th largest country by area"
+      },
+      "source": {
+        "name": "britannica.com",
+        "url": "https://www.britannica.com/topic/political-system/Federalism",
+        "license": ""
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    },
+    {
+      "value": {
+        "label": "India",
+        "value": "7th largest country by area"
+      },
+      "source": {
+        "name": "britannica.com",
+        "url": "https://www.britannica.com/topic/political-system/Federalism",
+        "license": ""
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    },
+    {
+      "value": {
+        "label": "Argentina",
+        "value": "8th largest country by area"
+      },
+      "source": {
+        "name": "britannica.com",
+        "url": "https://www.britannica.com/topic/political-system/Federalism",
+        "license": ""
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    }
+  ],
+  "trivia": [
+    {
+      "value": {
+        "q": "Which Welsh singer spent a sixth consecutive week at #1 on the UK Official Singles Chart in late November 2026 with 'Babydoll'?",
+        "a": "Jamie Miller"
+      },
+      "source": {
+        "name": "hitsdailydouble.com",
+        "url": "https://hitsdailydouble.com/news&id=343606&title=U.K.-CHARTS%253A-TAKE-THAT-TOTALS-10TH-%25231-LP",
+        "license": ""
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    },
+    {
+      "value": {
+        "q": "Which K-pop group debuted at #1 on the US Billboard 200 chart dated November 28, 2026, with their EP 'GOLDEN HOUR : Part.6'?",
+        "a": "ATEEZ"
+      },
+      "source": {
+        "name": "creativedisc.com",
+        "url": "https://creativedisc.com/2026/11/billboard-200-28-november-2026/",
+        "license": ""
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    },
+    {
+      "value": {
+        "q": "Which Hunger Games prequel film topped both the North American and UK-Ireland box office following its release in late November 2026?",
+        "a": "The Hunger Games: Sunrise on the Reaping"
+      },
+      "source": {
+        "name": "screendaily.com",
+        "url": "https://www.screendaily.com/news/the-hunger-games-sunrise-on-the-reaping-scores-99m-at-uk-ireland-box-office-as-nathan-fielders-you-can-see-everything-sets-documentary-records/5199427.article",
+        "license": ""
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    }
+  ],
+  "geography": [
+    {
+      "value": {
+        "fact": "Seven of the eight largest countries in the world by geographic area are organized as federal states, with China being the sole unitary state among them."
+      },
+      "source": {
+        "name": "britannica.com",
+        "url": "https://www.britannica.com/topic/political-system/Federalism",
+        "license": ""
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    },
+    {
+      "value": {
+        "fact": "Australia is the flattest continent on Earth and, with the exception of Antarctica, the driest."
+      },
+      "source": {
+        "name": "britannica.com",
+        "url": "https://www.britannica.com/place/Australia",
+        "license": ""
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    },
+    {
+      "value": {
+        "fact": "Canberra, the capital of Australia, is located on a plain at the foot of the Australian Alps astride the Molonglo River."
+      },
+      "source": {
+        "name": "britannica.com",
+        "url": "https://www.britannica.com/place/Canberra",
+        "license": ""
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    }
+  ],
+  "chart_history": [],
+  "events": [
+    {
+      "value": {
+        "name": "St. Andrew's Day",
+        "on": "2026-11-30",
+        "where": "Scotland",
+        "what": "The official national day of Scotland celebrating its patron saint with traditional food, music, and ceilidh dancing.",
+        "source_url": "https://www.timeanddate.com/holidays/uk/st-andrew-day",
+        "evidence": "St Andrew's Day is a bank holiday in Scotland on November 30."
+      },
+      "source": {
+        "name": "timeanddate.com",
+        "url": "https://www.timeanddate.com/holidays/uk/st-andrew-day",
+        "license": ""
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    },
+    {
+      "value": {
+        "name": "Great Union Day",
+        "on": "2026-12-01",
+        "where": "Romania",
+        "what": "Romania's national holiday commemorating the 1918 unification of Transylvania and other historical regions with the Kingdom of Romania.",
+        "source_url": "https://en.wikipedia.org/wiki/Great_Union_Day",
+        "evidence": "Romanian national holiday celebrated on 1 December"
+      },
+      "source": {
+        "name": "en.wikipedia.org",
+        "url": "https://en.wikipedia.org/wiki/Great_Union_Day",
+        "license": ""
+      },
+      "retrieved_at": "2026-11-29T15:59:26+00:00"
+    }
+  ]
+}
