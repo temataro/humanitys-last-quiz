@@ -1,29 +1,24 @@
 {
-  "rendered_at": "2026-11-29T16:01:19+00:00",
-  "week_id": "2026-W48",
-  "edition_no": 48,
-  "generated_at": "2026-11-29T15:59:26+00:00",
+  "rendered_at": "2026-12-06T16:09:53+00:00",
+  "week_id": "2026-W49",
+  "edition_no": 49,
+  "generated_at": "2026-12-06T16:07:57+00:00",
   "mode": "live",
-  "editions": 20,
+  "editions": 21,
   "counts": {
     "births": 16,
     "deaths": 10,
     "charts": 1,
-    "box_office": 0,
-    "top_list": 8,
+    "box_office": 1,
+    "top_list": 10,
     "trivia": 3,
     "geography": 3,
-    "events": 2
+    "events": 1
   },
   "sources": [
     "Wikipedia",
     "Wikipedia recent deaths",
-    "Billboard Hot 100",
-    "britannica.com",
-    "hitsdailydouble.com",
-    "creativedisc.com",
-    "screendaily.com",
-    "timeanddate.com",
-    "en.wikipedia.org"
+    "vertexaisearch.cloud.google.com",
+    "who.int"
   ]
 }

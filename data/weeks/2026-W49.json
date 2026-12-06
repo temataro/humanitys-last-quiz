@@ -1,0 +1,950 @@
+{
+  "week_id": "2026-W49",
+  "edition_no": 49,
+  "sunday": "2026-12-06",
+  "range_start": "2026-11-30",
+  "range_end": "2026-12-06",
+  "range_label": "30 November – 6 December 2026",
+  "generated_at": "2026-12-06T16:07:57+00:00",
+  "standfirst": "Ella Langley leads the US Billboard Hot 100 with Choosin' Texas.",
+  "top_list_title": "Ten largest islands in the world by land area",
+  "banker": "Ella Langley — number one on the US Billboard Hot 100.",
+  "placeholder": false,
+  "portraits": {
+    "Zoë Kravitz": {
+      "url": "media/b489e2273d1d96bc.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Zoe_Kravitz_at_Caught_stealing_premiere_London_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Zoe_Kravitz_at_Caught_stealing_premiere_London_2025.jpg",
+      "credit": "Amy Martin Photography",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "title": "Zoë Kravitz"
+    },
+    "Britney Spears": {
+      "url": "media/ffa633465b1c28ca.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Britney_Spears_2013_%28Straighten_Crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Britney_Spears_2013_(Straighten_Crop).jpg",
+      "credit": "Glenn Francis",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "title": "Britney Spears"
+    },
+    "Aaron Rodgers": {
+      "url": "media/26b47d9bc79c603e.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Aaron_Rodgers_OCT2022_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Aaron_Rodgers_OCT2022_(cropped).jpg",
+      "credit": "All-Pro Reels",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "title": "Aaron Rodgers"
+    },
+    "Amanda Seyfried": {
+      "url": "media/b97eab8632750329.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Amanda_Seyfried_at_the_83rd_Venice_International_Film_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Amanda_Seyfried_at_the_83rd_Venice_International_Film_Festival.jpg",
+      "credit": "LucaFazPhoto",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "title": "Amanda Seyfried"
+    },
+    "Dennis Wilson": {
+      "url": "media/bbb1bfec842c386a.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Dennis_Wilson_1982_%28portrait_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Dennis_Wilson_1982_(portrait_crop).jpg",
+      "credit": "Caribou records",
+      "license": "Public domain",
+      "license_url": "",
+      "title": "Dennis Wilson"
+    },
+    "Marisa Tomei": {
+      "url": "media/f9c93f072da10cad.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Marisa_Tomei_Photo_Op_GalaxyCon_Raleigh_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Marisa_Tomei_Photo_Op_GalaxyCon_Raleigh_2024_(cropped).jpg",
+      "credit": "Super Festivals from Ft. Lauderdale, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "title": "Marisa Tomei"
+    },
+    "Walt Disney": {
+      "url": "media/903faf50ddfad56d.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Walt_Disney_1946_%28cropped2%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Walt_Disney_1946_(cropped2).JPG",
+      "credit": "Boy Scouts of America",
+      "license": "Public domain",
+      "license_url": "",
+      "title": "Walt Disney"
+    },
+    "Giannis Antetokounmpo": {
+      "url": "media/fe73399837e9b29f.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Giannis_Antetokounmpo_%2851915153421%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Giannis_Antetokounmpo_(51915153421)_(cropped).jpg",
+      "credit": "Erik Drost",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "title": "Giannis Antetokounmpo"
+    },
+    "Eric Bauza": {
+      "url": "media/deb32c93e66f69e6.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Eric_Bauza_by_Gage_Skidmore_%28Cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Eric_Bauza_by_Gage_Skidmore_(Cropped).jpg",
+      "credit": "Gage Skidmore",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "title": "Eric Bauza"
+    },
+    "Raheem Sterling": {
+      "url": "media/a952c43d2c12c34c.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Raheem_Sterling_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Raheem_Sterling_2018.jpg",
+      "credit": "Антон Зайцев",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "title": "Raheem Sterling"
+    },
+    "Judi Dench": {
+      "url": "media/deb81a813279b409.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Judi_Dench_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Judi_Dench_2023.jpg",
+      "credit": "Raph_PH",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "title": "Judi Dench"
+    },
+    "John Malkovich": {
+      "url": "media/a31da0e2f6a071d7.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/John_Malkovich%2C_Berlinale_2023_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:John_Malkovich,_Berlinale_2023_(cropped).jpg",
+      "credit": "Elena Ternovaja",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "title": "John Malkovich"
+    },
+    "Kenneth Branagh": {
+      "url": "media/6a1c6468bfe57f3b.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Kenneth_Branagh_portrait_at_TIFF_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Kenneth_Branagh_portrait_at_TIFF_2026.jpg",
+      "credit": "K6ka",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "title": "Kenneth Branagh"
+    },
+    "Joe Burrow": {
+      "url": "media/2fe214722832d949.png",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Joe_Burrow_-_Lordstown_interview_-_1_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Joe_Burrow_-_Lordstown_interview_-_1_(cropped).png",
+      "credit": "Lordstown Motors",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "title": "Joe Burrow"
+    },
+    "Marco Pierre White": {
+      "url": "media/36b397492c39c46d.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/MarcoPierreWhite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:MarcoPierreWhite.jpg",
+      "credit": "Dorota Trupp",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "title": "Marco Pierre White"
+    },
+    "Hailee Steinfeld": {
+      "url": "media/bbdfcdf6af0a33c3.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Hailee_Steinfeld_by_Gage_Skidmore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Hailee_Steinfeld_by_Gage_Skidmore.jpg",
+      "credit": "Gage Skidmore",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "title": "Hailee Steinfeld"
+    },
+    "Michael Caine": {
+      "url": "media/1235fe58b21b97e7.png",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Michael_Caine_1967_further_crop.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Michael_Caine_1967_further_crop.tif",
+      "credit": "",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "title": "Michael Caine"
+    },
+    "Warren Buffett": {
+      "url": "media/5ac69c09fbb1fbbf.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_(cropped).jpg",
+      "credit": "USA International Trade Administration",
+      "license": "Public domain",
+      "license_url": "",
+      "title": "Warren Buffett"
+    },
+    "Maceo Parker": {
+      "url": "media/0dbb6cd1aa3dfb5e.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Maceo_Parker_1997.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Maceo_Parker_1997.jpg",
+      "credit": "John Mathew Smith & www.celebrity-photos.com from Laurel  Maryland, USA",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "title": "Maceo Parker"
+    },
+    "Colin McDowell": {
+      "url": "media/f810034af6701757.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Colin_McDowell_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Colin_McDowell_(cropped).jpg",
+      "credit": "iqons",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "title": "Colin McDowell"
+    },
+    "Chi McBride": {
+      "url": "media/7d1f5304113d482b.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Chi_McBride_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Chi_McBride_2.jpg",
+      "credit": "Kristin Dos Santos",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "title": "Chi McBride"
+    },
+    "Sherry Alberoni": {
+      "url": "media/594f3e8dda5d6188.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/The_Mickey_Mouse_Club_Mouseketeers_Sherry_Alberoni_1956.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:The_Mickey_Mouse_Club_Mouseketeers_Sherry_Alberoni_1956.jpg",
+      "credit": "Macfadden Publications",
+      "license": "Public domain",
+      "license_url": "",
+      "title": "Sherry Alberoni"
+    },
+    "Palhinha (footballer, born 1967)": {
+      "url": "media/4481d7f301e0e812.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Jorge_Ferreira_da_Silva_%28Palhinha%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Jorge_Ferreira_da_Silva_(Palhinha)_01.jpg",
+      "credit": "Tales.ebner",
+      "license": "Public domain",
+      "license_url": "",
+      "title": "Palhinha (footballer, born 1967)"
+    },
+    "Ron Nagle": {
+      "url": "media/9dc7a448f6d87ad9.png",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Ron_Nagle_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Ron_Nagle_(cropped).png",
+      "credit": "Westoforegon",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "title": "Ron Nagle"
+    },
+    "Ella Langley": {
+      "url": "media/e2949c337e326f4f.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Ella_Langley_2026_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Ella_Langley_2026_(cropped).jpg",
+      "credit": "Rick Munroe",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "title": "Ella Langley"
+    },
+    "Ashe": {
+      "url": "media/1ce234c2b160cd9e.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Ashe_%40_The_Bellwether_06_20_2025_%2854848889173%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Ashe_@_The_Bellwether_06_20_2025_(54848889173).jpg",
+      "credit": "Justin Higuchi",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "title": "Ashe (singer)"
+    }
+  },
+  "people_window": "1 December 2026 – 11 December 2026",
+  "proper_nouns": [
+    "Ashe",
+    "Ella Langley",
+    "Grand Theft Auto VI: The Album",
+    "The Hunger Games: Sunrise on the Reaping",
+    "Stop The Wedding!",
+    "Choosin' Texas",
+    "Greenland",
+    "New Guinea",
+    "Borneo",
+    "Madagascar",
+    "Baffin Island",
+    "Sumatra",
+    "Honshu",
+    "Victoria Island",
+    "Great Britain",
+    "Ellesmere Island",
+    "Lake Baikal",
+    "Vatican City",
+    "The Lateran Treaty",
+    "Panem",
+    "Rome",
+    "Italy",
+    "Siberia",
+    "UK",
+    "US",
+    "Billboard Hot 100",
+    "Billboard 200",
+    "Official Singles Chart",
+    "Ashe",
+    "Ella Langley"
+  ],
+  "births": [
+    {
+      "value": {
+        "year": 1988,
+        "who": "Zoë Kravitz",
+        "what": "American actress, singer, and model",
+        "on": "2026-12-01"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Zo%C3%AB_Kravitz",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    },
+    {
+      "value": {
+        "year": 1981,
+        "who": "Britney Spears",
+        "what": "American singer-songwriter, dancer, and actress",
+        "on": "2026-12-02"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Britney_Spears",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    },
+    {
+      "value": {
+        "year": 1983,
+        "who": "Aaron Rodgers",
+        "what": "American football player",
+        "on": "2026-12-02"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Aaron_Rodgers",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    },
+    {
+      "value": {
+        "year": 1985,
+        "who": "Amanda Seyfried",
+        "what": "American actress",
+        "on": "2026-12-03"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Amanda_Seyfried",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    },
+    {
+      "value": {
+        "year": 1944,
+        "who": "Dennis Wilson",
+        "what": "American singer-songwriter, producer, and drummer (died 1983)",
+        "on": "2026-12-04"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dennis_Wilson",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    },
+    {
+      "value": {
+        "year": 1964,
+        "who": "Marisa Tomei",
+        "what": "American actress",
+        "on": "2026-12-04"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Marisa_Tomei",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    },
+    {
+      "value": {
+        "year": 1901,
+        "who": "Walt Disney",
+        "what": "American animator, director, producer, and screenwriter, co-founded The Walt Disney Company (died 1966)",
+        "on": "2026-12-05"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Walt_Disney",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    },
+    {
+      "value": {
+        "year": 1994,
+        "who": "Giannis Antetokounmpo",
+        "what": "Greek-Nigerian basketball player",
+        "on": "2026-12-06"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Giannis_Antetokounmpo",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    },
+    {
+      "value": {
+        "year": 1979,
+        "who": "Eric Bauza",
+        "what": "Canadian-American voice actor and comedian (died 2026)",
+        "on": "2026-12-07"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eric_Bauza",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    },
+    {
+      "value": {
+        "year": 1994,
+        "who": "Raheem Sterling",
+        "what": "English footballer",
+        "on": "2026-12-08"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Raheem_Sterling",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    },
+    {
+      "value": {
+        "year": 1934,
+        "who": "Judi Dench",
+        "what": "English actress",
+        "on": "2026-12-09"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Judi_Dench",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    },
+    {
+      "value": {
+        "year": 1953,
+        "who": "John Malkovich",
+        "what": "American actor and producer",
+        "on": "2026-12-09"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/John_Malkovich",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    },
+    {
+      "value": {
+        "year": 1960,
+        "who": "Kenneth Branagh",
+        "what": "British actor director, producer, and screenwriter",
+        "on": "2026-12-10"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kenneth_Branagh",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    },
+    {
+      "value": {
+        "year": 1996,
+        "who": "Joe Burrow",
+        "what": "American football player",
+        "on": "2026-12-10"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Joe_Burrow",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    },
+    {
+      "value": {
+        "year": 1961,
+        "who": "Marco Pierre White",
+        "what": "English chef and mentor",
+        "on": "2026-12-11"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Marco_Pierre_White",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    },
+    {
+      "value": {
+        "year": 1996,
+        "who": "Hailee Steinfeld",
+        "what": "American actress, singer and songwriter",
+        "on": "2026-12-11"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hailee_Steinfeld",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    }
+  ],
+  "deaths": [
+    {
+      "value": {
+        "year": 2026,
+        "who": "Michael Caine",
+        "what": "93, English actor ( Alfie , Hannah and Her Sisters , The Cider House Rules ), Oscar winner ( 1987 , 2000 ).",
+        "on": "2026-12-01",
+        "proper_nouns": [
+          "Sir Michael Caine",
+          "Alfie",
+          "Hannah and Her Sisters",
+          "The Cider House Rules",
+          "Oscar"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_December_2026#1",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    },
+    {
+      "value": {
+        "year": 2026,
+        "who": "Warren Buffett",
+        "what": "96, American investor and philanthropist, CEO (1970–2025) and chairman (1970–2026) of Berkshire Hathaway .",
+        "on": "2026-12-01",
+        "proper_nouns": [
+          "Warren Buffett",
+          "Berkshire Hathaway"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_December_2026#1",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    },
+    {
+      "value": {
+        "year": 2026,
+        "who": "Maceo Parker",
+        "what": "83, American saxophonist ( The J.B.'s , Parliament-Funkadelic ).",
+        "on": "2026-12-01",
+        "proper_nouns": [
+          "Maceo Parker",
+          "The J.B.'s",
+          "Parliament-Funkadelic"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_December_2026#1",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    },
+    {
+      "value": {
+        "year": 2026,
+        "who": "Colin McDowell",
+        "what": "90, British fashion editor ( The Sunday Times ).",
+        "on": "2026-12-01",
+        "proper_nouns": [
+          "Colin McDowell",
+          "The Sunday Times"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_December_2026#1",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    },
+    {
+      "value": {
+        "year": 2026,
+        "who": "Chi McBride",
+        "what": "65, American actor ( Boston Public , Hawaii Five-0 , The Terminal ). (death announced on this date)",
+        "on": "2026-12-02",
+        "proper_nouns": [
+          "Chi McBride",
+          "Boston Public",
+          "Hawaii Five-0",
+          "The Terminal"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_December_2026#2",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    },
+    {
+      "value": {
+        "year": 2026,
+        "who": "Sherry Alberoni",
+        "what": "79, American actress ( The Mickey Mouse Club , Josie and the Pussycats , Mighty Orbots ), cancer.",
+        "on": "2026-12-02",
+        "proper_nouns": [
+          "Sherry Alberoni",
+          "The Mickey Mouse Club",
+          "Josie and the Pussycats",
+          "Mighty Orbots"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_December_2026#2",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    },
+    {
+      "value": {
+        "year": 2026,
+        "who": "Palhinha (footballer, born 1967)",
+        "what": "58, Brazilian footballer ( São Paulo , Cruzeiro , national team ), traffic collision.",
+        "on": "2026-12-02",
+        "proper_nouns": [
+          "Palhinha",
+          "São Paulo",
+          "Cruzeiro"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_December_2026#2",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    },
+    {
+      "value": {
+        "year": 2026,
+        "who": "Ron Nagle",
+        "what": "87, American sculptor, musician ( The Mystery Trend ) and songwriter.",
+        "on": "2026-12-02",
+        "proper_nouns": [
+          "Ron Nagle",
+          "The Mystery Trend"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_December_2026#2",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    },
+    {
+      "value": {
+        "year": 2026,
+        "who": "Keith Skues",
+        "what": "87, British radio broadcaster ( BBC Radio 1 ).",
+        "on": "2026-12-03",
+        "proper_nouns": [
+          "Keith Skues",
+          "BBC Radio 1"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_December_2026#3",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    },
+    {
+      "value": {
+        "year": 2026,
+        "who": "Marlyne Barrett",
+        "what": "48, American actress ( Chicago Med , The Wire , Hitch ).",
+        "on": "2026-12-05",
+        "proper_nouns": [
+          "Marlyne Barrett",
+          "Chicago Med",
+          "The Wire",
+          "Hitch"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_December_2026#5",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    }
+  ],
+  "charts": [
+    {
+      "value": {
+        "territory": "US",
+        "chart": "Billboard Hot 100",
+        "title": "Choosin' Texas",
+        "artist": "Ella Langley",
+        "chart_date": "2026-12-05",
+        "evidence": "Choosin' Texas – Ella Langley ( 1 ) SAWGOD/Columbia/Triple Tigers (30 weeks No. 1)"
+      },
+      "source": {
+        "name": "vertexaisearch.cloud.google.com",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhWqVMFosd9CcIiJB01gu4asCjyWlIMpwtiL0Xv5MB5lCusCI0ItpSZyiiMppUrOnQim2ZV-9cmm5jc-U_G06uWopuyYrLi-yoFiQBNFCMBghAsIqqBQ-gkoZyWYqiNJlmJgcgQpmTOPq90bWhUVf4n4Trkj0gkHjeNA==",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    }
+  ],
+  "box_office": [
+    {
+      "value": {
+        "region": "US",
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "note": "Estimated $22 million gross for the weekend of December 4–6, 2026, holding #1 for a third consecutive frame.",
+        "weekend_end": "2026-12-06",
+        "evidence": "The Hunger Games: Sunrise on the Reaping is on track for a third straight No. 1 weekend at the North American box office"
+      },
+      "source": {
+        "name": "vertexaisearch.cloud.google.com",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGCToHg460QPAa3cE4dfLrHlKbOYlpULd4bPnpuPEmd9zpOsHx2xxGMkGum6numz6XcJJmAwXrvV_Hbfb2lyIFY5yhZDM-Sr2yG1besR3WcP81nzh8zK7_8jQ8gKzgraZh-ktOOMJNATAtxnDlfB1p0JAeCZIhKLgyIuj1cAGxxthyWBAHeiy6MuOEYw7hjDKT9eU5Xqf-qij6n3a1h3VQ6kv_t_-qYzWr90MGDOnipaJNk4FIM6AwqU4W",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    }
+  ],
+  "top_list": [
+    {
+      "value": {
+        "label": "Greenland",
+        "value": "2,166,086 sq km"
+      },
+      "source": {
+        "name": "vertexaisearch.cloud.google.com",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2oHQxoXtI1_ZG7HQn3nwI7zjB6KxQOIS0VZ7iTezih63woBW1Bh5HN2FugOa6ETc-dMehVnktav_CsoXU4Eh1zDaOScNkesezMAiHCwSgOZgcfoHrBB75Co_p7iyRS1oz86p-_2wIVCy0pOHu477bB8RvGzE=",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    },
+    {
+      "value": {
+        "label": "New Guinea",
+        "value": "821,400 sq km"
+      },
+      "source": {
+        "name": "vertexaisearch.cloud.google.com",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2oHQxoXtI1_ZG7HQn3nwI7zjB6KxQOIS0VZ7iTezih63woBW1Bh5HN2FugOa6ETc-dMehVnktav_CsoXU4Eh1zDaOScNkesezMAiHCwSgOZgcfoHrBB75Co_p7iyRS1oz86p-_2wIVCy0pOHu477bB8RvGzE=",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    },
+    {
+      "value": {
+        "label": "Borneo",
+        "value": "755,000 sq km"
+      },
+      "source": {
+        "name": "vertexaisearch.cloud.google.com",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2oHQxoXtI1_ZG7HQn3nwI7zjB6KxQOIS0VZ7iTezih63woBW1Bh5HN2FugOa6ETc-dMehVnktav_CsoXU4Eh1zDaOScNkesezMAiHCwSgOZgcfoHrBB75Co_p7iyRS1oz86p-_2wIVCy0pOHu477bB8RvGzE=",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    },
+    {
+      "value": {
+        "label": "Madagascar",
+        "value": "591,896 sq km"
+      },
+      "source": {
+        "name": "vertexaisearch.cloud.google.com",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2oHQxoXtI1_ZG7HQn3nwI7zjB6KxQOIS0VZ7iTezih63woBW1Bh5HN2FugOa6ETc-dMehVnktav_CsoXU4Eh1zDaOScNkesezMAiHCwSgOZgcfoHrBB75Co_p7iyRS1oz86p-_2wIVCy0pOHu477bB8RvGzE=",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    },
+    {
+      "value": {
+        "label": "Baffin Island",
+        "value": "507,451 sq km"
+      },
+      "source": {
+        "name": "vertexaisearch.cloud.google.com",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2oHQxoXtI1_ZG7HQn3nwI7zjB6KxQOIS0VZ7iTezih63woBW1Bh5HN2FugOa6ETc-dMehVnktav_CsoXU4Eh1zDaOScNkesezMAiHCwSgOZgcfoHrBB75Co_p7iyRS1oz86p-_2wIVCy0pOHu477bB8RvGzE=",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    },
+    {
+      "value": {
+        "label": "Sumatra",
+        "value": "480,793 sq km"
+      },
+      "source": {
+        "name": "vertexaisearch.cloud.google.com",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2oHQxoXtI1_ZG7HQn3nwI7zjB6KxQOIS0VZ7iTezih63woBW1Bh5HN2FugOa6ETc-dMehVnktav_CsoXU4Eh1zDaOScNkesezMAiHCwSgOZgcfoHrBB75Co_p7iyRS1oz86p-_2wIVCy0pOHu477bB8RvGzE=",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    },
+    {
+      "value": {
+        "label": "Honshu",
+        "value": "227,898 sq km"
+      },
+      "source": {
+        "name": "vertexaisearch.cloud.google.com",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2oHQxoXtI1_ZG7HQn3nwI7zjB6KxQOIS0VZ7iTezih63woBW1Bh5HN2FugOa6ETc-dMehVnktav_CsoXU4Eh1zDaOScNkesezMAiHCwSgOZgcfoHrBB75Co_p7iyRS1oz86p-_2wIVCy0pOHu477bB8RvGzE=",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    },
+    {
+      "value": {
+        "label": "Victoria Island",
+        "value": "217,291 sq km"
+      },
+      "source": {
+        "name": "vertexaisearch.cloud.google.com",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2oHQxoXtI1_ZG7HQn3nwI7zjB6KxQOIS0VZ7iTezih63woBW1Bh5HN2FugOa6ETc-dMehVnktav_CsoXU4Eh1zDaOScNkesezMAiHCwSgOZgcfoHrBB75Co_p7iyRS1oz86p-_2wIVCy0pOHu477bB8RvGzE=",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    },
+    {
+      "value": {
+        "label": "Great Britain",
+        "value": "209,331 sq km"
+      },
+      "source": {
+        "name": "vertexaisearch.cloud.google.com",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2oHQxoXtI1_ZG7HQn3nwI7zjB6KxQOIS0VZ7iTezih63woBW1Bh5HN2FugOa6ETc-dMehVnktav_CsoXU4Eh1zDaOScNkesezMAiHCwSgOZgcfoHrBB75Co_p7iyRS1oz86p-_2wIVCy0pOHu477bB8RvGzE=",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    },
+    {
+      "value": {
+        "label": "Ellesmere Island",
+        "value": "196,236 sq km"
+      },
+      "source": {
+        "name": "vertexaisearch.cloud.google.com",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2oHQxoXtI1_ZG7HQn3nwI7zjB6KxQOIS0VZ7iTezih63woBW1Bh5HN2FugOa6ETc-dMehVnktav_CsoXU4Eh1zDaOScNkesezMAiHCwSgOZgcfoHrBB75Co_p7iyRS1oz86p-_2wIVCy0pOHu477bB8RvGzE=",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    }
+  ],
+  "trivia": [
+    {
+      "value": {
+        "q": "Which lake is both the deepest continental body of water and the largest freshwater lake by volume on Earth?",
+        "a": "Lake Baikal"
+      },
+      "source": {
+        "name": "vertexaisearch.cloud.google.com",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8tZVFpM9DrxSvGG2hvVAflg7QNuRoTl_z11gwP_6gSdaLpNOFJuBMr76lcP560TZOoOqY-3QsyWVDxbUrZYysjr396zFwqlUyGmX6QqrMydhfV1LBva26KgzzwKrjXB9E",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    },
+    {
+      "value": {
+        "q": "With a total land area of just 0.44 square kilometres (0.17 square miles), what is the world's smallest independent nation-state?",
+        "a": "Vatican City"
+      },
+      "source": {
+        "name": "vertexaisearch.cloud.google.com",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfGPrga4NB7qdqdhLi53gfIQTruqxwCKu1per2nSp2x4n84adA1Eyh-tb1sHI5TmLz-aGM5U2xlgBntHmCeK-j3SVYXNxAdQIaBjtMF8pDwvV7WjAmXzH4jyZOl34w5i4X0c08FT8Hf0CXxM8t-fw3m5nh8TlgWCwbnHZ6",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    },
+    {
+      "value": {
+        "q": "What 1929 treaty formally recognized the sovereign independence of Vatican City within Italy?",
+        "a": "The Lateran Treaty"
+      },
+      "source": {
+        "name": "vertexaisearch.cloud.google.com",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfG6D3gDaIlcoMnhp9nzSiI82zODYuv52ueI8M5rzpf_unY3eA8ztd7U2DLL8ec2-3KHjHGi2to-qvARbJXJwxiIBdhjkYgky_1I-FrQCdunaUJ7XeXQKQdVYMslHzpLmAVVfV",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    }
+  ],
+  "geography": [
+    {
+      "value": {
+        "fact": "Lake Baikal in southern Siberia reaches a maximum depth of 1,620 metres (5,315 feet), containing roughly one-fifth of the Earth's surface fresh water."
+      },
+      "source": {
+        "name": "vertexaisearch.cloud.google.com",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8tZVFpM9DrxSvGG2hvVAflg7QNuRoTl_z11gwP_6gSdaLpNOFJuBMr76lcP560TZOoOqY-3QsyWVDxbUrZYysjr396zFwqlUyGmX6QqrMydhfV1LBva26KgzzwKrjXB9E",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    },
+    {
+      "value": {
+        "fact": "Vatican City is an enclave entirely enclosed by the Italian capital of Rome."
+      },
+      "source": {
+        "name": "vertexaisearch.cloud.google.com",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfGPrga4NB7qdqdhLi53gfIQTruqxwCKu1per2nSp2x4n84adA1Eyh-tb1sHI5TmLz-aGM5U2xlgBntHmCeK-j3SVYXNxAdQIaBjtMF8pDwvV7WjAmXzH4jyZOl34w5i4X0c08FT8Hf0CXxM8t-fw3m5nh8TlgWCwbnHZ6",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    },
+    {
+      "value": {
+        "fact": "Greenland is the world's largest island, covering an area of 2,166,086 square kilometres between the North Atlantic and Arctic Oceans."
+      },
+      "source": {
+        "name": "vertexaisearch.cloud.google.com",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2oHQxoXtI1_ZG7HQn3nwI7zjB6KxQOIS0VZ7iTezih63woBW1Bh5HN2FugOa6ETc-dMehVnktav_CsoXU4Eh1zDaOScNkesezMAiHCwSgOZgcfoHrBB75Co_p7iyRS1oz86p-_2wIVCy0pOHu477bB8RvGzE=",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    }
+  ],
+  "chart_history": [],
+  "events": [
+    {
+      "value": {
+        "name": "World AIDS Day",
+        "on": "2026-12-01",
+        "where": "Global",
+        "what": "Observed annually on December 1 since 1988 to raise global awareness of HIV/AIDS and honor affected lives.",
+        "source_url": "https://www.who.int/campaigns/world-aids-day/2026",
+        "evidence": "WHO joins partners and communities to commemorate World AIDS Day 2026"
+      },
+      "source": {
+        "name": "who.int",
+        "url": "https://www.who.int/campaigns/world-aids-day/2026",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-06T16:07:57+00:00"
+    }
+  ]
+}
