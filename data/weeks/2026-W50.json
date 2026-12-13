@@ -1,0 +1,863 @@
+{
+  "week_id": "2026-W50",
+  "edition_no": 50,
+  "sunday": "2026-12-13",
+  "range_start": "2026-12-07",
+  "range_end": "2026-12-13",
+  "range_label": "7 – 13 December 2026",
+  "generated_at": "2026-12-13T22:34:37+00:00",
+  "standfirst": "A fresh selection of sourced facts for the next quiz night.",
+  "top_list_title": "Ten largest economies by GDP",
+  "banker": "the US #1 single is “All I Want For Christmas Is You” by Mariah Carey (Billboard Hot 100, chart dated 2026-12-12).",
+  "placeholder": false,
+  "portraits": {
+    "Sinéad O'Connor": {
+      "url": "media/589e4456385c4307.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Sinead_O%27Connor_%2814828633401%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Sinead_O%27Connor_(14828633401)_(cropped).jpg",
+      "credit": "Bryan Ledgard",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "title": "Sinéad O'Connor"
+    },
+    "Judi Dench": {
+      "url": "media/deb81a813279b409.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Judi_Dench_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Judi_Dench_2023.jpg",
+      "credit": "Raph_PH",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "title": "Judi Dench"
+    },
+    "John Malkovich": {
+      "url": "media/a31da0e2f6a071d7.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/John_Malkovich%2C_Berlinale_2023_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:John_Malkovich,_Berlinale_2023_(cropped).jpg",
+      "credit": "Elena Ternovaja",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "title": "John Malkovich"
+    },
+    "Kenneth Branagh": {
+      "url": "media/6a1c6468bfe57f3b.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Kenneth_Branagh_portrait_at_TIFF_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Kenneth_Branagh_portrait_at_TIFF_2026.jpg",
+      "credit": "K6ka",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "title": "Kenneth Branagh"
+    },
+    "Joe Burrow": {
+      "url": "media/2fe214722832d949.png",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Joe_Burrow_-_Lordstown_interview_-_1_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Joe_Burrow_-_Lordstown_interview_-_1_(cropped).png",
+      "credit": "Lordstown Motors",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "title": "Joe Burrow"
+    },
+    "Hailee Steinfeld": {
+      "url": "media/bbdfcdf6af0a33c3.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Hailee_Steinfeld_by_Gage_Skidmore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Hailee_Steinfeld_by_Gage_Skidmore.jpg",
+      "credit": "Gage Skidmore",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "title": "Hailee Steinfeld"
+    },
+    "Frank Sinatra": {
+      "url": "media/5eac927366b9dcb8.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Frank_Sinatra_%281957_studio_portrait_close-up%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Frank_Sinatra_(1957_studio_portrait_close-up).jpg",
+      "credit": "Photograph by Capitol Records , per a credit found in the 1959 edition of the International Celebrity Register at page 696 . No known source credits an individual photographer.",
+      "license": "Public domain",
+      "license_url": "",
+      "title": "Frank Sinatra"
+    },
+    "Jennifer Connelly": {
+      "url": "media/8996fb0236c1ddad.png",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Jennifer_Connelly_2019_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Jennifer_Connelly_2019_2.png",
+      "credit": "MTV International",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "title": "Jennifer Connelly"
+    },
+    "Taylor Swift": {
+      "url": "media/3303debb639f6859.png",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_%283%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_(3).png",
+      "credit": "iHeartRadioCA",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "title": "Taylor Swift"
+    },
+    "George VI": {
+      "url": "media/961daf167ff111c3.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/King_George_VI_LOC_matpc.14736_A_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:King_George_VI_LOC_matpc.14736_A_(cropped).jpg",
+      "credit": "Matson Photo Service",
+      "license": "Public domain",
+      "license_url": "",
+      "title": "George VI"
+    },
+    "Don Johnson": {
+      "url": "media/34b54623bbdbd935.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Don_Johnson_TIFF_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Don_Johnson_TIFF_2019.jpg",
+      "credit": "Peter Kudlacz",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "title": "Don Johnson"
+    },
+    "Zara Larsson": {
+      "url": "media/7dee8e292be8cefd.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Zara_Larsson_Midnight_Sun_European_Tour_%28cropped%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Zara_Larsson_Midnight_Sun_European_Tour_(cropped)_(cropped).jpg",
+      "credit": "Hellomoto100",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "title": "Zara Larsson"
+    },
+    "Pope Francis": {
+      "url": "media/dee6533bf05c43c7.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Pope_Francis_Korea_Haemi_Castle_19_%284x5_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Pope_Francis_Korea_Haemi_Castle_19_(4x5_cropped).jpg",
+      "credit": "Korea.net / Korean Culture and Information Service (Jeon Han)",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "title": "Pope Francis"
+    },
+    "Sarah Paulson": {
+      "url": "media/1708154cffca3619.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/SarahPaulson-byPhilipRomano3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:SarahPaulson-byPhilipRomano3.jpg",
+      "credit": "PhilipRomanoPhoto",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "title": "Sarah Paulson"
+    },
+    "Brad Pitt": {
+      "url": "media/a03deb367d267f81.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Brad_Pitt-69858.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Brad_Pitt-69858.jpg",
+      "credit": "Harald Krichel",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "title": "Brad Pitt"
+    },
+    "Hans Peter Stihl": {
+      "url": "media/68a31c436f03c873.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Bundesarchiv_Bild_183-1989-0619-029%2C_Berlin%2C_Gespr%C3%A4ch_G%C3%BCnter_Mittag%2C_Hans-Peter_Stihl_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-0619-029,_Berlin,_Gespr%C3%A4ch_G%C3%BCnter_Mittag,_Hans-Peter_Stihl_(cropped).jpg",
+      "credit": "Bernd Settnik",
+      "license": "CC BY-SA 3.0 de",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "title": "Hans Peter Stihl"
+    },
+    "Eamonn Holmes": {
+      "url": "media/e140eb50ae3fcc78.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Eamon_Holmes_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Eamon_Holmes_(cropped).jpg",
+      "credit": "Eric The Fish",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "title": "Eamonn Holmes"
+    },
+    "Don McLean": {
+      "url": "media/d11b973966c35b5e.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Don_McLean_1976.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Don_McLean_1976.JPG",
+      "credit": "Herbert S. Gart, management",
+      "license": "Public domain",
+      "license_url": "",
+      "title": "Don McLean"
+    },
+    "Lee Majors": {
+      "url": "media/c94a65f6af34545e.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Lee_Majors_1973.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Lee_Majors_1973.JPG",
+      "credit": "ABC Television",
+      "license": "Public domain",
+      "license_url": "",
+      "title": "Lee Majors"
+    },
+    "Deen Castronovo": {
+      "url": "media/56747ce2366a689c.png",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Deen_Castronovo_2018_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Deen_Castronovo_2018_(cropped).png",
+      "credit": "Tommy-Orange",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "title": "Deen Castronovo"
+    },
+    "Paul Martin": {
+      "url": "media/eabbfa2636aed8a2.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Paul_Martin_in_2006_%283x4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Paul_Martin_in_2006_(3x4).jpg",
+      "credit": "Kate Gottli on Flickr",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "title": "Paul Martin"
+    },
+    "Mariah Carey": {
+      "url": "media/31d910ea37f8ddad.png",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Mariah_Carey_Library_of_Congress_2023_1_Cropped_3.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Mariah_Carey_Library_of_Congress_2023_1_Cropped_3.png",
+      "credit": "Shawn Miller",
+      "license": "Public domain",
+      "license_url": "",
+      "title": "Mariah Carey"
+    }
+  },
+  "people_window": "8 December 2026 – 18 December 2026",
+  "proper_nouns": [],
+  "births": [
+    {
+      "value": {
+        "year": 1966,
+        "who": "Sinéad O'Connor",
+        "what": "Irish singer-songwriter (died 2023)",
+        "on": "2026-12-08"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sin%C3%A9ad_O'Connor",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    },
+    {
+      "value": {
+        "year": 1934,
+        "who": "Judi Dench",
+        "what": "English actress",
+        "on": "2026-12-09"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Judi_Dench",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    },
+    {
+      "value": {
+        "year": 1953,
+        "who": "John Malkovich",
+        "what": "American actor and producer",
+        "on": "2026-12-09"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/John_Malkovich",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    },
+    {
+      "value": {
+        "year": 1960,
+        "who": "Kenneth Branagh",
+        "what": "British actor director, producer, and screenwriter",
+        "on": "2026-12-10"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kenneth_Branagh",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    },
+    {
+      "value": {
+        "year": 1996,
+        "who": "Joe Burrow",
+        "what": "American football player",
+        "on": "2026-12-10"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Joe_Burrow",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    },
+    {
+      "value": {
+        "year": 1996,
+        "who": "Hailee Steinfeld",
+        "what": "American actress, singer and songwriter",
+        "on": "2026-12-11"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hailee_Steinfeld",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    },
+    {
+      "value": {
+        "year": 1915,
+        "who": "Frank Sinatra",
+        "what": "American singer, actor, and producer (died 1998)",
+        "on": "2026-12-12"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Frank_Sinatra",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    },
+    {
+      "value": {
+        "year": 1970,
+        "who": "Jennifer Connelly",
+        "what": "American actress",
+        "on": "2026-12-12"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jennifer_Connelly",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    },
+    {
+      "value": {
+        "year": 1989,
+        "who": "Taylor Swift",
+        "what": "American singer-songwriter",
+        "on": "2026-12-13"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Taylor_Swift",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    },
+    {
+      "value": {
+        "year": 1895,
+        "who": "George VI",
+        "what": "of the United Kingdom (died 1952)",
+        "on": "2026-12-14"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/George_VI",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    },
+    {
+      "value": {
+        "year": 1949,
+        "who": "Don Johnson",
+        "what": "American actor",
+        "on": "2026-12-15"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Don_Johnson",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    },
+    {
+      "value": {
+        "year": 1997,
+        "who": "Zara Larsson",
+        "what": "Swedish singer and songwriter",
+        "on": "2026-12-16"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Zara_Larsson",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    },
+    {
+      "value": {
+        "year": 1936,
+        "who": "Pope Francis",
+        "what": "Argentinian Pope of the Catholic Church (died 2025)",
+        "on": "2026-12-17"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pope_Francis",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    },
+    {
+      "value": {
+        "year": 1974,
+        "who": "Sarah Paulson",
+        "what": "American actress",
+        "on": "2026-12-17"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sarah_Paulson",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    },
+    {
+      "value": {
+        "year": 1963,
+        "who": "Brad Pitt",
+        "what": "American actor and producer",
+        "on": "2026-12-18"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brad_Pitt",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    }
+  ],
+  "deaths": [
+    {
+      "value": {
+        "year": 2026,
+        "who": "Hans Peter Stihl",
+        "what": "94, German manufacturing industry executive, chairman of Stihl (1973–2002).",
+        "on": "2026-12-08",
+        "proper_nouns": [
+          "Hans Peter Stihl",
+          "Stihl"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_December_2026#8",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    },
+    {
+      "value": {
+        "year": 2026,
+        "who": "Jeremy Leven",
+        "what": "85, American film director and screenwriter ( Don Juan DeMarco , The Notebook , My Sister's Keeper ), prostate cancer.",
+        "on": "2026-12-08",
+        "proper_nouns": [
+          "Jeremy Leven",
+          "Don Juan DeMarco",
+          "The Notebook",
+          "My Sister's Keeper"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_December_2026#8",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    },
+    {
+      "value": {
+        "year": 2026,
+        "who": "Ian Robertson (rugby union, born 1945)",
+        "what": "81, Scottish rugby union player ( national team ) and sportscaster ( BBC Radio ).",
+        "on": "2026-12-09",
+        "proper_nouns": [
+          "Ian Robertson",
+          "BBC Radio"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_December_2026#9",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    },
+    {
+      "value": {
+        "year": 2026,
+        "who": "Eamonn Holmes",
+        "what": "67, Northern Irish television presenter ( Sunrise , This Morning , It's Not Me, It's You ).",
+        "on": "2026-12-10",
+        "proper_nouns": [
+          "Eamonn Holmes",
+          "Sunrise",
+          "This Morning",
+          "It's Not Me, It's You"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_December_2026#10",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    },
+    {
+      "value": {
+        "year": 2026,
+        "who": "Don McLean",
+        "what": "81, American Hall of Fame singer-songwriter (\" American Pie \", \" Vincent \", \" And I Love You So \"), cardiac arrest.",
+        "on": "2026-12-10",
+        "proper_nouns": [
+          "Don McLean",
+          "Hall of Fame",
+          "American Pie",
+          "Vincent",
+          "And I Love You So"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_December_2026#10",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    },
+    {
+      "value": {
+        "year": 2026,
+        "who": "Ethel Caterham",
+        "what": "117, British supercentenarian, world's oldest living person (since 2025) and last living verified person born in the 1900s decade.",
+        "on": "2026-12-10",
+        "proper_nouns": [
+          "Ethel Caterham"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_December_2026#10",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    },
+    {
+      "value": {
+        "year": 2026,
+        "who": "Lee Majors",
+        "what": "87, American actor ( The Six Million Dollar Man , The Fall Guy , The Big Valley ).",
+        "on": "2026-12-12",
+        "proper_nouns": [
+          "Lee Majors",
+          "The Six Million Dollar Man",
+          "The Fall Guy",
+          "The Big Valley"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_December_2026#12",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    },
+    {
+      "value": {
+        "year": 2026,
+        "who": "Deen Castronovo",
+        "what": "62, American rock drummer ( Bad English , Hardline , Journey ).",
+        "on": "2026-12-12",
+        "proper_nouns": [
+          "Deen Castronovo",
+          "Bad English",
+          "Hardline",
+          "Journey"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_December_2026#12",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    },
+    {
+      "value": {
+        "year": 2026,
+        "who": "Paul Martin",
+        "what": "88, Canadian politician, prime minister (2003–2006).",
+        "on": "2026-12-13",
+        "proper_nouns": [
+          "Paul Martin"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_December_2026#13",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    }
+  ],
+  "charts": [
+    {
+      "value": {
+        "territory": "US",
+        "chart": "Billboard Hot 100",
+        "title": "All I Want For Christmas Is You",
+        "artist": "Mariah Carey"
+      },
+      "source": {
+        "name": "Billboard Hot 100",
+        "url": "https://www.billboard.com/charts/hot-100/",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    }
+  ],
+  "box_office": [],
+  "top_list": [
+    {
+      "value": {
+        "label": "United States",
+        "value": "$30.77T"
+      },
+      "source": {
+        "name": "World Bank",
+        "url": "https://api.worldbank.org/v2/indicator/NY.GDP.MKTP.CD",
+        "license": "CC BY 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    },
+    {
+      "value": {
+        "label": "China",
+        "value": "$19.50T"
+      },
+      "source": {
+        "name": "World Bank",
+        "url": "https://api.worldbank.org/v2/indicator/NY.GDP.MKTP.CD",
+        "license": "CC BY 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    },
+    {
+      "value": {
+        "label": "Germany",
+        "value": "$5.05T"
+      },
+      "source": {
+        "name": "World Bank",
+        "url": "https://api.worldbank.org/v2/indicator/NY.GDP.MKTP.CD",
+        "license": "CC BY 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    },
+    {
+      "value": {
+        "label": "Japan",
+        "value": "$4.44T"
+      },
+      "source": {
+        "name": "World Bank",
+        "url": "https://api.worldbank.org/v2/indicator/NY.GDP.MKTP.CD",
+        "license": "CC BY 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    },
+    {
+      "value": {
+        "label": "United Kingdom",
+        "value": "$4.00T"
+      },
+      "source": {
+        "name": "World Bank",
+        "url": "https://api.worldbank.org/v2/indicator/NY.GDP.MKTP.CD",
+        "license": "CC BY 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    },
+    {
+      "value": {
+        "label": "India",
+        "value": "$3.96T"
+      },
+      "source": {
+        "name": "World Bank",
+        "url": "https://api.worldbank.org/v2/indicator/NY.GDP.MKTP.CD",
+        "license": "CC BY 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    },
+    {
+      "value": {
+        "label": "France",
+        "value": "$3.37T"
+      },
+      "source": {
+        "name": "World Bank",
+        "url": "https://api.worldbank.org/v2/indicator/NY.GDP.MKTP.CD",
+        "license": "CC BY 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    },
+    {
+      "value": {
+        "label": "Russian Federation",
+        "value": "$2.56T"
+      },
+      "source": {
+        "name": "World Bank",
+        "url": "https://api.worldbank.org/v2/indicator/NY.GDP.MKTP.CD",
+        "license": "CC BY 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    },
+    {
+      "value": {
+        "label": "Italy",
+        "value": "$2.55T"
+      },
+      "source": {
+        "name": "World Bank",
+        "url": "https://api.worldbank.org/v2/indicator/NY.GDP.MKTP.CD",
+        "license": "CC BY 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    },
+    {
+      "value": {
+        "label": "Canada",
+        "value": "$2.32T"
+      },
+      "source": {
+        "name": "World Bank",
+        "url": "https://api.worldbank.org/v2/indicator/NY.GDP.MKTP.CD",
+        "license": "CC BY 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    }
+  ],
+  "trivia": [
+    {
+      "value": {
+        "q": "Which artist composed the original soundtrack for \"Watch Dogs 2\"?",
+        "a": "Hudson Mohawke"
+      },
+      "source": {
+        "name": "Open Trivia DB",
+        "url": "https://opentdb.com",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    },
+    {
+      "value": {
+        "q": "Who was the original drummer for The Beatles?",
+        "a": "Tommy Moore"
+      },
+      "source": {
+        "name": "Open Trivia DB",
+        "url": "https://opentdb.com",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    },
+    {
+      "value": {
+        "q": "When was Nintendo's Virtual Boy released?",
+        "a": "1995"
+      },
+      "source": {
+        "name": "Open Trivia DB",
+        "url": "https://opentdb.com",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    }
+  ],
+  "geography": [
+    {
+      "value": {
+        "fact": "The largest country by land area is Russian Federation, at 16.38M km²."
+      },
+      "source": {
+        "name": "World Bank",
+        "url": "https://api.worldbank.org/v2/indicator/AG.LND.TOTL.K2",
+        "license": "CC BY 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    },
+    {
+      "value": {
+        "fact": "The smallest country by land area (World Bank data) is Monaco, at 2 km²."
+      },
+      "source": {
+        "name": "World Bank",
+        "url": "https://api.worldbank.org/v2/indicator/AG.LND.TOTL.K2",
+        "license": "CC BY 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    },
+    {
+      "value": {
+        "fact": "The most populous country is India, with about 1.46B people."
+      },
+      "source": {
+        "name": "World Bank",
+        "url": "https://api.worldbank.org/v2/indicator/SP.POP.TOTL",
+        "license": "CC BY 4.0"
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    }
+  ],
+  "chart_history": [],
+  "events": [
+    {
+      "value": {
+        "name": "Feast of the Immaculate Conception",
+        "on": "2026-12-08",
+        "where": "Vatican City / Global",
+        "what": "A major Catholic feast day celebrating the belief in the Immaculate Conception of Mary, traditionally marked in Rome by a papal act of veneration at the Spanish Steps.",
+        "source_url": "https://www.catholicculture.org/culture/liturgicalyear/calendar/day.cfm?date=2026-12-08",
+        "evidence": "Solemnity of the Immaculate Conception of the Blessed Virgin Mary - December 08, 2026"
+      },
+      "source": {
+        "name": "catholicculture.org",
+        "url": "https://www.catholicculture.org/culture/liturgicalyear/calendar/day.cfm?date=2026-12-08",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    },
+    {
+      "value": {
+        "name": "Day of the Virgin of Guadalupe",
+        "on": "2026-12-12",
+        "where": "Mexico",
+        "what": "Mexico's major religious holiday commemorating the Marian apparitions reported by Saint Juan Diego on Tepeyac Hill in 1531.",
+        "source_url": "https://www.timeanddate.com/holidays/mexico/day-of-virgin-guadalupe",
+        "evidence": "The Day of the Virgin of Guadalupe (Día de la Virgen de Guadalupe) is a popular Catholic feast"
+      },
+      "source": {
+        "name": "timeanddate.com",
+        "url": "https://www.timeanddate.com/holidays/mexico/day-of-virgin-guadalupe",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    },
+    {
+      "value": {
+        "name": "Qatar National Day",
+        "on": "2026-12-18",
+        "where": "Qatar",
+        "what": "A national holiday commemorating the 1878 unification of Qatar under founder Sheikh Jassim bin Mohammed Al Thani, celebrated with parades and fireworks.",
+        "source_url": "https://en.wikipedia.org/wiki/National_Day_(Qatar)",
+        "evidence": "It is celebrated annually on 18 December and is a national holiday"
+      },
+      "source": {
+        "name": "en.wikipedia.org",
+        "url": "https://en.wikipedia.org/wiki/National_Day_(Qatar)",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-13T22:34:37+00:00"
+    }
+  ]
+}
