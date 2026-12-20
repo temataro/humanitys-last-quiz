@@ -1,28 +1,29 @@
 {
-  "rendered_at": "2026-12-13T22:36:31+00:00",
-  "week_id": "2026-W50",
-  "edition_no": 50,
-  "generated_at": "2026-12-13T22:34:37+00:00",
+  "rendered_at": "2026-12-20T13:04:06+00:00",
+  "week_id": "2026-W51",
+  "edition_no": 51,
+  "generated_at": "2026-12-20T13:01:24+00:00",
   "mode": "live",
-  "editions": 22,
+  "editions": 23,
   "counts": {
-    "births": 15,
-    "deaths": 9,
+    "births": 16,
+    "deaths": 10,
     "charts": 1,
     "box_office": 0,
     "top_list": 10,
     "trivia": 3,
     "geography": 3,
-    "events": 3
+    "events": 5
   },
   "sources": [
     "Wikipedia",
     "Wikipedia recent deaths",
-    "Billboard Hot 100",
-    "World Bank",
-    "Open Trivia DB",
-    "catholicculture.org",
-    "timeanddate.com",
-    "en.wikipedia.org"
+    "en.wikipedia.org",
+    "britannica.com",
+    "publicholidays.co.za",
+    "farmersalmanac.com",
+    "publicholidays.sg",
+    "zonaturistica.com",
+    "timeanddate.com"
   ]
 }

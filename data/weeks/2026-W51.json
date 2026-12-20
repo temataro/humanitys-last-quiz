@@ -1,0 +1,1060 @@
+{
+  "week_id": "2026-W51",
+  "edition_no": 51,
+  "sunday": "2026-12-20",
+  "range_start": "2026-12-14",
+  "range_end": "2026-12-20",
+  "range_label": "14 – 20 December 2026",
+  "generated_at": "2026-12-20T13:01:24+00:00",
+  "standfirst": "Mariah Carey leads the US Billboard Hot 100 with All I Want for Christmas Is You.",
+  "top_list_title": "Ten key milestones of the Space Race (1957–1965)",
+  "banker": "Mariah Carey — number one on the US Billboard Hot 100.",
+  "placeholder": false,
+  "portraits": {
+    "Don Johnson": {
+      "url": "media/34b54623bbdbd935.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Don_Johnson_TIFF_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Don_Johnson_TIFF_2019.jpg",
+      "credit": "Peter Kudlacz",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "title": "Don Johnson"
+    },
+    "Jane Austen": {
+      "url": "media/9b56f6a4621e8c14.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/CassandraAusten-JaneAusten%28c.1810%29_hires.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:CassandraAusten-JaneAusten(c.1810)_hires.jpg",
+      "credit": "Cassandra Austen",
+      "license": "Public domain",
+      "license_url": "",
+      "title": "Jane Austen"
+    },
+    "Theo James": {
+      "url": "media/9eff4513c0288a3b.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Theo_James_Divergent_premiere.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Theo_James_Divergent_premiere.jpg",
+      "credit": "Christopher William Adach from London, UK",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "title": "Theo James"
+    },
+    "Sarah Paulson": {
+      "url": "media/1708154cffca3619.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/SarahPaulson-byPhilipRomano3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:SarahPaulson-byPhilipRomano3.jpg",
+      "credit": "PhilipRomanoPhoto",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "title": "Sarah Paulson"
+    },
+    "Joseph Stalin": {
+      "url": "media/23b54a3f605f47f3.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/StalinCropped1943.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:StalinCropped1943.jpg",
+      "credit": "Franklin D. Roosevelt Library Public Domain Photographs",
+      "license": "Public domain",
+      "license_url": "",
+      "title": "Joseph Stalin"
+    },
+    "Brad Pitt": {
+      "url": "media/a03deb367d267f81.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Brad_Pitt-69858.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Brad_Pitt-69858.jpg",
+      "credit": "Harald Krichel",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "title": "Brad Pitt"
+    },
+    "Jake Gyllenhaal": {
+      "url": "media/4795c1701a84814c.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Jake_Gyllenhaal_2019_by_Glenn_Francis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Jake_Gyllenhaal_2019_by_Glenn_Francis.jpg",
+      "credit": "Toglenn",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "title": "Jake Gyllenhaal"
+    },
+    "Jonah Hill": {
+      "url": "media/c3e50dc1f82f63cf.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Jonah_Hill-4939_%28cropped%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Jonah_Hill-4939_(cropped)_(cropped).jpg",
+      "credit": "Harald Krichel",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "title": "Jonah Hill"
+    },
+    "Kylian Mbappé": {
+      "url": "media/6073bcb258c09b81.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Kylian_Mbappe_France_v_Senegal_16_June_2026-391_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Senegal_16_June_2026-391_(cropped).jpg",
+      "credit": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "title": "Kylian Mbappé"
+    },
+    "Samuel L. Jackson": {
+      "url": "media/6a4760ae728a8021.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/SamuelLJackson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:SamuelLJackson.jpg",
+      "credit": "Philip Romano",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "title": "Samuel L. Jackson"
+    },
+    "Jean-Michel Basquiat": {
+      "url": "media/49f6834c7c4c92dc.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Jean-Michel_Basquiat_passport_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Jean-Michel_Basquiat_passport_(cropped).jpg",
+      "credit": "Unknown author Unknown author",
+      "license": "Public domain",
+      "license_url": "",
+      "title": "Jean-Michel Basquiat"
+    },
+    "Ralph Fiennes": {
+      "url": "media/9bffa44d9bcf89f2.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/ConclaveBFILFF101024_%2816_of_44%29_%2854062064271%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:ConclaveBFILFF101024_(16_of_44)_(54062064271)_(cropped).jpg",
+      "credit": "Raph_PH",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "title": "Ralph Fiennes"
+    },
+    "Jim Harbaugh": {
+      "url": "media/4c6a9224477404c5.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Jim_Harbaugh_%28Michigan_Wolverines_football_coach%29_during_Sept._29%2C_2018_game_against_Northwestern_Wildcats_at_Ryan_Field_%28441201710451%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Jim_Harbaugh_(Michigan_Wolverines_football_coach)_during_Sept._29,_2018_game_against_Northwestern_Wildcats_at_Ryan_Field_(441201710451).jpg",
+      "credit": "Maize & Blue Nation",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "title": "Jim Harbaugh"
+    },
+    "Howard Hughes": {
+      "url": "media/40d54c1b371c3ae0.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Howard_Hughes_1938.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Howard_Hughes_1938.jpg",
+      "credit": "Acme Newspictures",
+      "license": "Public domain",
+      "license_url": "",
+      "title": "Howard Hughes"
+    },
+    "Isaac Newton": {
+      "url": "media/9e4e7af68765a984.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Portrait_of_Sir_Isaac_Newton%2C_1689_%28brightened%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton,_1689_(brightened).jpg",
+      "credit": "Godfrey Kneller",
+      "license": "Public domain",
+      "license_url": "",
+      "title": "Isaac Newton"
+    },
+    "Justin Trudeau": {
+      "url": "media/e301e4a8db2e98c4.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Prime_Minister_Trudeau%27s_message_on_Christmas_2023_%280m29s%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Trudeau%27s_message_on_Christmas_2023_(0m29s)_(cropped).jpg",
+      "credit": "Justin Trudeau – Prime Minister of Canada",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "title": "Justin Trudeau"
+    },
+    "Bill Gothard": {
+      "url": "media/77d67afc831fb6cf.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Bill_Gothard_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Bill_Gothard_03.jpg",
+      "credit": "Institute in Basic Life Principles",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "title": "Bill Gothard"
+    },
+    "Mongane Wally Serote": {
+      "url": "media/8d72aab04ae6ed7d.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Serote.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Serote.jpg",
+      "credit": "Serge Aspeslag",
+      "license": "Public domain",
+      "license_url": "",
+      "title": "Mongane Wally Serote"
+    },
+    "A. M. Naik": {
+      "url": "media/6535ecc85b2b1f4c.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Mr._A.M._Naik_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Mr._A.M._Naik_(cropped).jpg",
+      "credit": "AntonyCV",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "title": "A. M. Naik"
+    },
+    "Harvey Goldsmith": {
+      "url": "media/d9c15a661ae87a45.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Peter_Hayes_%26_Robert_Been_of_BRMC_w_Roger_Daltrey_of_the_Who_and_Harvey_Goldsmith_%2858394853%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Peter_Hayes_%26_Robert_Been_of_BRMC_w_Roger_Daltrey_of_the_Who_and_Harvey_Goldsmith_(58394853).jpg",
+      "credit": "Liane Chan from Buena Park, United States",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "title": "Harvey Goldsmith"
+    },
+    "Pat Vegas": {
+      "url": "media/2d919ffbd84ab4cb.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Pat_Vegas_at_L.A._prepares_for_its_first_Indigenous_Peoples_Day_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Pat_Vegas_at_L.A._prepares_for_its_first_Indigenous_Peoples_Day_(cropped).jpg",
+      "credit": "Luke Harold",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "title": "Pat Vegas"
+    },
+    "William Sheller": {
+      "url": "media/bfa223dc96b5f79f.png",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Identite-WilliamSheller-1976-Sacem.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Identite-WilliamSheller-1976-Sacem.png",
+      "credit": "Inconnu",
+      "license": "Public domain",
+      "license_url": "",
+      "title": "William Sheller"
+    },
+    "Geneviève Bujold": {
+      "url": "media/e42732042ecc853c.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Genevi%C3%A8ve_Bujold_-_1969.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Genevi%C3%A8ve_Bujold_-_1969.jpg",
+      "credit": "movie studio",
+      "license": "Public domain",
+      "license_url": "",
+      "title": "Geneviève Bujold"
+    },
+    "Mariah Carey": {
+      "url": "media/31d910ea37f8ddad.png",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Mariah_Carey_Library_of_Congress_2023_1_Cropped_3.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Mariah_Carey_Library_of_Congress_2023_1_Cropped_3.png",
+      "credit": "Shawn Miller",
+      "license": "Public domain",
+      "license_url": "",
+      "title": "Mariah Carey"
+    },
+    "Elton John": {
+      "url": "media/7a4c0f6f31944fb1.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:EltonDocBFILFF101024_(4_of_17)_(cropped).jpg",
+      "credit": "Raph_PH",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "title": "Elton John"
+    },
+    "CMAT": {
+      "url": "media/cc5f22dc544025e5.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/CMAT%2C_May_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:CMAT,_May_2025_(cropped).jpg",
+      "credit": "Raph_PH",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "title": "CMAT"
+    },
+    "Don Toliver": {
+      "url": "media/bc01544506a4cb07.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Don_Toliver_at_nitrous_octane_world_tour_leg_2_in_Oslo_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Don_Toliver_at_nitrous_octane_world_tour_leg_2_in_Oslo_(cropped).jpg",
+      "credit": "Premeditated",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "title": "Don Toliver"
+    },
+    "Yuri Gagarin": {
+      "url": "media/1f08d50cd04c7c1e.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Yuri_Gagarin_with_awards_%28cropped%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Yuri_Gagarin_with_awards_(cropped)_2.jpg",
+      "credit": "Александр Моклецов / СовИнформБюро",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "title": "Yuri Gagarin"
+    },
+    "John Glenn": {
+      "url": "media/f3c89eab7272b670.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/John_Glenn_Low_Res.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:John_Glenn_Low_Res.jpg",
+      "credit": "U.S. Senate Historical Office",
+      "license": "Public domain",
+      "license_url": "",
+      "title": "John Glenn"
+    },
+    "Valentina Tereshkova": {
+      "url": "media/51aef847fd1d0bb2.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Valentina_Tereshkova_%282024-02-29%29_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Valentina_Tereshkova_(2024-02-29)_crop.jpg",
+      "credit": "This file comes from the website of the President of the Russian Federation and is licensed under the Creative Commons Attribution 4.0 License. In short: you are free to distribute and modify the file as long as you attribute www.kremlin.ru . Note: Works published on site before April 8, 2015 are also licensed under Creative Commons Attribution 3.0 License. The permission letter from the Press Secretary for the President of the Russian Federation is available here .",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "title": "Valentina Tereshkova"
+    },
+    "Aleksei Leonov": {
+      "url": "media/f597cdd40d61a096.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Alexei_Leonov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Alexei_Leonov.jpg",
+      "credit": "This image or video was catalogued by Lyndon B. Johnson Space Center of the United States National Aeronautics and Space Administration (NASA) under Photo ID: S74-20824 .",
+      "license": "Public domain",
+      "license_url": "",
+      "title": "Alexei Leonov"
+    },
+    "Ed White": {
+      "url": "media/f613d0050d227b2b.jpg",
+      "large_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Edward_White_1966_%284x5_cropped%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Edward_White_1966_(4x5_cropped).jpeg",
+      "credit": "NASA",
+      "license": "Public domain",
+      "license_url": "",
+      "title": "Ed White (astronaut)"
+    }
+  },
+  "people_window": "15 December 2026 – 25 December 2026",
+  "proper_nouns": [
+    "Elton John",
+    "CMAT",
+    "Mariah Carey",
+    "Don Toliver",
+    "Avengers: Doomsday",
+    "Sputnik 1",
+    "Sputnik 2",
+    "Explorer 1",
+    "Vostok 1",
+    "Yuri Gagarin",
+    "Mercury-Atlas 6",
+    "John Glenn",
+    "Vostok 6",
+    "Valentina Tereshkova",
+    "Voskhod 1",
+    "Voskhod 2",
+    "Aleksei Leonov",
+    "Gemini 3",
+    "Gemini 4",
+    "Ed White",
+    "Lake Baikal",
+    "Angel Falls",
+    "Paraná River",
+    "Volga River",
+    "Amazon River",
+    "Step Into Christmas",
+    "All I Want for Christmas Is You",
+    "Nitrous",
+    "UK",
+    "US",
+    "Siberia",
+    "Venezuela",
+    "Europe",
+    "South America",
+    "Elton John",
+    "CMAT",
+    "Mariah Carey",
+    "Don Toliver",
+    "Yuri Gagarin",
+    "John Glenn",
+    "Valentina Tereshkova",
+    "Aleksei Leonov",
+    "Ed White"
+  ],
+  "births": [
+    {
+      "value": {
+        "year": 1949,
+        "who": "Don Johnson",
+        "what": "American actor",
+        "on": "2026-12-15"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Don_Johnson",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "year": 1775,
+        "who": "Jane Austen",
+        "what": "English novelist (died 1817)",
+        "on": "2026-12-16"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jane_Austen",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "year": 1984,
+        "who": "Theo James",
+        "what": "English actor",
+        "on": "2026-12-16"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Theo_James",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "year": 1974,
+        "who": "Sarah Paulson",
+        "what": "American actress",
+        "on": "2026-12-17"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sarah_Paulson",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "year": 1878,
+        "who": "Joseph Stalin",
+        "what": "Georgian-Russian marshal and politician, General Secretary of the Communist Party of the Soviet Union (died 1953)",
+        "on": "2026-12-18"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Joseph_Stalin",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "year": 1963,
+        "who": "Brad Pitt",
+        "what": "American actor and producer",
+        "on": "2026-12-18"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brad_Pitt",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "year": 1980,
+        "who": "Jake Gyllenhaal",
+        "what": "American actor and producer",
+        "on": "2026-12-19"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jake_Gyllenhaal",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "year": 1983,
+        "who": "Jonah Hill",
+        "what": "American actor, producer, and screenwriter",
+        "on": "2026-12-20"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jonah_Hill",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "year": 1998,
+        "who": "Kylian Mbappé",
+        "what": "French footballer",
+        "on": "2026-12-20"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kylian_Mbapp%C3%A9",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "year": 1948,
+        "who": "Samuel L. Jackson",
+        "what": "American actor and producer",
+        "on": "2026-12-21"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Samuel_L._Jackson",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "year": 1960,
+        "who": "Jean-Michel Basquiat",
+        "what": "American painter and poet (died 1988)",
+        "on": "2026-12-22"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jean-Michel_Basquiat",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "year": 1962,
+        "who": "Ralph Fiennes",
+        "what": "English actor",
+        "on": "2026-12-22"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ralph_Fiennes",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "year": 1963,
+        "who": "Jim Harbaugh",
+        "what": "American football player and coach",
+        "on": "2026-12-23"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jim_Harbaugh",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "year": 1905,
+        "who": "Howard Hughes",
+        "what": "American businessman, engineer, and pilot (died 1976)",
+        "on": "2026-12-24"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Howard_Hughes",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "year": 1642,
+        "who": "Isaac Newton",
+        "what": "English physicist and mathematician (died 1727)",
+        "on": "2026-12-25"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Isaac_Newton",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "year": 1971,
+        "who": "Justin Trudeau",
+        "what": "Canadian educator and politician, 23rd Prime Minister of Canada",
+        "on": "2026-12-25"
+      },
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Justin_Trudeau",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    }
+  ],
+  "deaths": [
+    {
+      "value": {
+        "year": 2026,
+        "who": "Bill Gothard",
+        "what": "92, American Christian minister, founder of Institute in Basic Life Principles , cardiac arrest.",
+        "on": "2026-12-15",
+        "proper_nouns": [
+          "Bill Gothard",
+          "Institute in Basic Life Principles"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_December_2026#15",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "year": 2026,
+        "who": "Channing Wilroy",
+        "what": "86, American dancer and actor ( Pink Flamingos , Cecil B. DeMented , A Dirty Shame ).",
+        "on": "2026-12-15",
+        "proper_nouns": [
+          "Channing Wilroy",
+          "Pink Flamingos",
+          "Cecil B. DeMented",
+          "A Dirty Shame"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_December_2026#15",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "year": 2026,
+        "who": "Mongane Wally Serote",
+        "what": "82, South African poet, writer and activist.",
+        "on": "2026-12-15",
+        "proper_nouns": [
+          "Mongane Wally Serote"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_December_2026#15",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "year": 2026,
+        "who": "A. M. Naik",
+        "what": "84, Indian conglomerate industry executive, CEO (1999–2023) and chairman (2003–2023) of Larsen & Toubro .",
+        "on": "2026-12-16",
+        "proper_nouns": [
+          "A. M. Naik",
+          "Larsen & Toubro"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_December_2026#16",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "year": 2026,
+        "who": "Michael Durrell",
+        "what": "87, American actor ( Beverly Hills, 90210 , Santa Barbara , Matlock ), pneumonia.",
+        "on": "2026-12-16",
+        "proper_nouns": [
+          "Michael Durrell",
+          "Beverly Hills, 90210",
+          "Santa Barbara",
+          "Matlock"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_December_2026#16",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "year": 2026,
+        "who": "Harvey Goldsmith",
+        "what": "80, English concert promoter ( Live Aid , Live 8 ).",
+        "on": "2026-12-17",
+        "proper_nouns": [
+          "Harvey Goldsmith",
+          "Live Aid",
+          "Live 8"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_December_2026#17",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "year": 2026,
+        "who": "Pat Vegas",
+        "what": "85, American musician ( Redbone ) and songwriter (\" The Witch Queen of New Orleans \"), complications from a stroke.",
+        "on": "2026-12-17",
+        "proper_nouns": [
+          "Pat Vegas",
+          "Redbone",
+          "The Witch Queen of New Orleans"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_December_2026#17",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "year": 2026,
+        "who": "William Sheller",
+        "what": "80, French composer and singer-songwriter.",
+        "on": "2026-12-17",
+        "proper_nouns": [
+          "William Sheller"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_December_2026#17",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "year": 2026,
+        "who": "Robin Dixon, 3rd Baron Glentoran",
+        "what": "91, British hereditary peer and bobsledder, Olympic champion ( 1964 ) and member of the House of Lords (1995–2018).",
+        "on": "2026-12-17",
+        "proper_nouns": [
+          "Robin Dixon, 3rd Baron Glentoran",
+          "House of Lords"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_December_2026#17",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "year": 2026,
+        "who": "Geneviève Bujold",
+        "what": "84, Canadian actress ( Anne of the Thousand Days , Coma , Dead Ringers ).",
+        "on": "2026-12-18",
+        "proper_nouns": [
+          "Geneviève Bujold",
+          "Anne of the Thousand Days",
+          "Coma",
+          "Dead Ringers"
+        ]
+      },
+      "source": {
+        "name": "Wikipedia recent deaths",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_December_2026#18",
+        "license": "CC BY-SA 4.0"
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    }
+  ],
+  "charts": [
+    {
+      "value": {
+        "territory": "US",
+        "chart": "Billboard Hot 100",
+        "title": "All I Want for Christmas Is You",
+        "artist": "Mariah Carey",
+        "chart_date": "2026-12-19",
+        "evidence": "Mariah Carey's 'All I Want for Christmas Is You' No. 1 on Hot 100 for 24th Week"
+      },
+      "source": {
+        "name": "en.wikipedia.org",
+        "url": "https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_number_ones_of_2026",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    }
+  ],
+  "box_office": [],
+  "top_list": [
+    {
+      "value": {
+        "label": "Sputnik 1",
+        "value": "First artificial satellite launched into Earth orbit (4 October 1957)"
+      },
+      "source": {
+        "name": "britannica.com",
+        "url": "https://www.britannica.com/summary/Timeline-of-the-Space-Race-1957-69",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "label": "Sputnik 2",
+        "value": "First spacecraft to carry a living animal, the dog Laika (3 November 1957)"
+      },
+      "source": {
+        "name": "britannica.com",
+        "url": "https://www.britannica.com/summary/Timeline-of-the-Space-Race-1957-69",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "label": "Explorer 1",
+        "value": "First artificial satellite launched by the United States (1 February 1958)"
+      },
+      "source": {
+        "name": "britannica.com",
+        "url": "https://www.britannica.com/summary/Timeline-of-the-Space-Race-1957-69",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "label": "Vostok 1",
+        "value": "First human spaceflight, carrying cosmonaut Yuri Gagarin (12 April 1961)"
+      },
+      "source": {
+        "name": "britannica.com",
+        "url": "https://www.britannica.com/summary/Timeline-of-the-Space-Race-1957-69",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "label": "Mercury-Atlas 6",
+        "value": "First American human orbital spaceflight, piloted by John Glenn (20 February 1962)"
+      },
+      "source": {
+        "name": "britannica.com",
+        "url": "https://www.britannica.com/summary/Timeline-of-the-Space-Race-1957-69",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "label": "Vostok 6",
+        "value": "First spaceflight by a woman, Valentina Tereshkova (16 June 1963)"
+      },
+      "source": {
+        "name": "britannica.com",
+        "url": "https://www.britannica.com/summary/Timeline-of-the-Space-Race-1957-69",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "label": "Voskhod 1",
+        "value": "First multi-person crewed spaceflight (12 October 1964)"
+      },
+      "source": {
+        "name": "britannica.com",
+        "url": "https://www.britannica.com/summary/Timeline-of-the-Space-Race-1957-69",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "label": "Voskhod 2",
+        "value": "First extravehicular activity (spacewalk), performed by Aleksei Leonov (18 March 1965)"
+      },
+      "source": {
+        "name": "britannica.com",
+        "url": "https://www.britannica.com/summary/Timeline-of-the-Space-Race-1957-69",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "label": "Gemini 3",
+        "value": "First multi-person U.S. crewed spaceflight (23 March 1965)"
+      },
+      "source": {
+        "name": "britannica.com",
+        "url": "https://www.britannica.com/summary/Timeline-of-the-Space-Race-1957-69",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "label": "Gemini 4",
+        "value": "First American spacewalk, performed by Ed White (3 June 1965)"
+      },
+      "source": {
+        "name": "britannica.com",
+        "url": "https://www.britannica.com/summary/Timeline-of-the-Space-Race-1957-69",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    }
+  ],
+  "trivia": [
+    {
+      "value": {
+        "q": "Which Soviet satellite became the first artificial satellite launched into Earth orbit in October 1957?",
+        "a": "Sputnik 1"
+      },
+      "source": {
+        "name": "britannica.com",
+        "url": "https://www.britannica.com/technology/Sputnik",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "q": "Located in Siberia, what is the deepest freshwater lake in the world?",
+        "a": "Lake Baikal"
+      },
+      "source": {
+        "name": "britannica.com",
+        "url": "https://www.britannica.com/place/Lake-Baikal",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "q": "Plunging 3,212 feet in Venezuela, what is the highest waterfall in the world?",
+        "a": "Angel Falls"
+      },
+      "source": {
+        "name": "britannica.com",
+        "url": "https://www.britannica.com/place/Angel-Falls",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    }
+  ],
+  "geography": [
+    {
+      "value": {
+        "fact": "Lake Baikal in Siberia is the world's deepest lake, reaching a maximum depth of 5,315 feet (1,620 metres)."
+      },
+      "source": {
+        "name": "britannica.com",
+        "url": "https://www.britannica.com/place/Lake-Baikal",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "fact": "The Paraná River is the second longest river in South America, trailing only the Amazon River."
+      },
+      "source": {
+        "name": "britannica.com",
+        "url": "https://www.britannica.com/place/Parana-River",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "fact": "The Volga River is the longest river in Europe."
+      },
+      "source": {
+        "name": "britannica.com",
+        "url": "https://www.britannica.com/place/Volga-River",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    }
+  ],
+  "chart_history": [],
+  "events": [
+    {
+      "value": {
+        "name": "Day of Reconciliation",
+        "on": "2026-12-16",
+        "where": "South Africa",
+        "what": "A national public holiday established in 1995 to foster national unity and reconciliation following the end of apartheid.",
+        "source_url": "https://publicholidays.co.za/day-of-reconciliation/",
+        "evidence": "In 2026, Day of Reconciliation falls on Wednesday 16 December."
+      },
+      "source": {
+        "name": "publicholidays.co.za",
+        "url": "https://publicholidays.co.za/day-of-reconciliation/",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "name": "Winter Solstice / Yule",
+        "on": "2026-12-21",
+        "where": "Northern Hemisphere",
+        "what": "A seasonal festival marking the shortest day of the year and the astronomical beginning of winter in the Northern Hemisphere.",
+        "source_url": "https://www.farmersalmanac.com/winter-solstice",
+        "evidence": "The winter solstice 2026 arrives on Monday, December 21, 2026"
+      },
+      "source": {
+        "name": "farmersalmanac.com",
+        "url": "https://www.farmersalmanac.com/winter-solstice",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "name": "Dongzhi Festival",
+        "on": "2026-12-22",
+        "where": "China and East Asia",
+        "what": "A traditional winter solstice festival celebrated with family reunions and the eating of tangyuan or dumplings.",
+        "source_url": "https://publicholidays.sg/winter-solstice/",
+        "evidence": "In 2026, Winter Solstice falls on Tuesday 22 December."
+      },
+      "source": {
+        "name": "publicholidays.sg",
+        "url": "https://publicholidays.sg/winter-solstice/",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "name": "Night of the Radishes (Noche de los Rábanos)",
+        "on": "2026-12-23",
+        "where": "Oaxaca, Mexico",
+        "what": "An annual Christmas-season tradition in which local artisans compete by carving intricate scenes from oversized radishes.",
+        "source_url": "https://www.zonaturistica.com/en/events/oaxaca/oaxaca/noche-de-los-rabanos",
+        "evidence": "competing every December 23rd to recreate the best Christmas scene made with radishes"
+      },
+      "source": {
+        "name": "zonaturistica.com",
+        "url": "https://www.zonaturistica.com/en/events/oaxaca/oaxaca/noche-de-los-rabanos",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    },
+    {
+      "value": {
+        "name": "Christmas Day",
+        "on": "2026-12-25",
+        "where": "Global",
+        "what": "An annual holiday celebrating the birth of Jesus Christ, observed around the world with religious services and festive gatherings.",
+        "source_url": "https://www.timeanddate.com/holidays/us/christmas-day",
+        "evidence": "Christmas is celebrated on December 25 every year"
+      },
+      "source": {
+        "name": "timeanddate.com",
+        "url": "https://www.timeanddate.com/holidays/us/christmas-day",
+        "license": ""
+      },
+      "retrieved_at": "2026-12-20T13:01:24+00:00"
+    }
+  ]
+}
